@@ -1,6 +1,6 @@
 IPV6 Issue has resolved,
 
-There is no issues with in Code the issue with IP( Internet Protocol )address As all you know that what is IPV4  and IPV6. A little bit brief here
+There is no issues, the issue with IP( Internet Protocol )address As all you know that what is IPV4  and IPV6. A little bit brief here
 
 IPV4:- IPv4 stands for Internet Protocol version 4. IPv4 uses 32 bits for its Internet addresses. That means it can support 2^32 IP addresses in total — around 4.29 billion. That may seem like a lot, but all 4.29 billion IP addresses have now been assigned to various institutions, leading to the crisis we face today.
 

@@ -1,4 +1,4 @@
-IPV6 Issue has resolved,
+iOS IPV6 Issue has resolved,
 
 There is no issues, the issue with IP( Internet Protocol )address As all you know that what is IPV4  and IPV6. A little bit brief here
 
